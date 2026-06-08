@@ -11,5 +11,6 @@ command -v unzip >/dev/null 2>&1 || { echo "ERROR: unzip not found"; exit 1; }
 
 rm -rf "$TMP"; mkdir -p "$TMP"
 curl -fsSL -o "$TMP/pkg.zip" "$URL"
-unzip -o -q "$TMP/pkg.zip" -d "$TMP"
+unzip -o -q "$TMP/pkg.zip" -d "$TMP" || true
+[ -f "$TMP/install.sh" ] || { echo "ERROR: install.sh not found after unzip"; exit 1; }
 sh "$TMP/install.sh"
