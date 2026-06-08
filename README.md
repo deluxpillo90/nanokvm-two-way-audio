@@ -34,7 +34,16 @@ your microphone goes into the target.
 - **SSH enabled** on the NanoKVM: Web UI → **Settings → SSH**.
 
 ## Install
-1. Copy this folder to the NanoKVM (from your PC):
+
+### Quick install (recommended) — one line on the NanoKVM
+SSH into your NanoKVM and run:
+```sh
+curl -sSL https://raw.githubusercontent.com/deluxpillo90/nanokvm-two-way-audio/main/get.sh | sh
+```
+Then **`reboot`**. That's it — open `https://<nanokvm-ip>:8080`.
+
+### Manual install (from the zip)
+1. Download `nanokvm-audio-pkg.zip` from the Releases page and copy it to the NanoKVM:
    ```
    scp -r nanokvm-audio-pkg root@<nanokvm-ip>:/mnt/data/
    ```
