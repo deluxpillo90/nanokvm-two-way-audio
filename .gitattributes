@@ -1,0 +1,6 @@
+# Shell scripts must stay LF so they run on the NanoKVM (busybox sh breaks on CRLF)
+*.sh text eol=lf
+# Go source / module files LF too
+*.go text eol=lf
+*.mod text eol=lf
+*.sum text eol=lf
